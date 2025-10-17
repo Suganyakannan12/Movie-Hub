@@ -2,7 +2,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import MovieHub from "./pages/MovieHub";
-import Watchlist from "./pages/Watchlist";
+import Watchlist from "./pages/WatchList";
 
 function App() {
   return (
